@@ -1,0 +1,31 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Local backups & logs
+*.bak
+*.log
+
+# Model weights & checkpoints (exceeds GitHub 100 MB limit; hosted separately)
+*.safetensor
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
